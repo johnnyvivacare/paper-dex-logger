@@ -2,7 +2,7 @@
 
 Started: 2026-10-09 00:41 UTC
 Last collection: 2026-12-04 16:06 UTC
-Cycles: 9918
+Cycles: 9919
 
 | Item | USD |
 |---|---:|
@@ -29,7 +29,7 @@ Metrics below cover only the period since this upgrade.
 Initial valued equity: $1000.00
 Current equity with quotes <=120s old: $64.73
 Maximum observed portfolio decline since upgrade: 93.53%
-Latest / largest saved-cycle gap: 31578s / 93927s.
+Latest / largest saved-cycle gap: 21s / 93927s.
 Cycles with uncertain equity: 0.
 New entries: allowed by controls
 
