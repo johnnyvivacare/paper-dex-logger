@@ -1,8 +1,8 @@
 # Opportunity paper experiment — $1,000 USD
 
 Started: 2026-10-12 22:52 UTC
-Last collection: 2027-01-01 18:15 UTC
-Cycles: 9161
+Last collection: 2027-01-01 23:37 UTC
+Cycles: 9162
 
 | Item | USD |
 |---|---:|
@@ -47,7 +47,7 @@ Metrics below cover only the period since this upgrade.
 Initial valued equity: $1000.00
 Current equity with quotes <=120s old: $64.83
 Maximum observed portfolio decline since upgrade: 94.07%
-Latest / largest saved-cycle gap: 29s / 94474s.
+Latest / largest saved-cycle gap: 19317s / 94474s.
 Cycles with uncertain equity: 0.
 New entries: allowed by controls
 
