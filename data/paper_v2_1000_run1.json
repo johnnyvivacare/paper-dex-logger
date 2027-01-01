@@ -18348,8 +18348,8 @@
       "observation_gap_seconds": 2791
     }
   ],
-  "cycles": 10659,
-  "last_run": 1798835701,
+  "cycles": 10660,
+  "last_run": 1798835721,
   "errors": [],
   "history": [
     {
@@ -156918,6 +156918,19 @@
       "controls_version": "controls-1",
       "observed_equity": 64.7326748314294,
       "entries_blocked": []
+    },
+    {
+      "ts": 1798835721,
+      "cash": 64.7326748314294,
+      "realized": -935.2673251685706,
+      "fresh_estimate": 0.0,
+      "stale_estimate": 0.0,
+      "unresolved": 0,
+      "open": 0,
+      "errors": [],
+      "controls_version": "controls-1",
+      "observed_equity": 64.7326748314294,
+      "entries_blocked": []
     }
   ],
   "controls": {
@@ -157138,12 +157151,24 @@
       {
         "ts": 1798835701,
         "equity": 64.7326748314294
+      },
+      {
+        "ts": 1798835719,
+        "equity": 64.7326748314294
+      },
+      {
+        "ts": 1798835719,
+        "equity": 64.7326748314294
+      },
+      {
+        "ts": 1798835721,
+        "equity": 64.7326748314294
       }
     ],
     "pause_until": 0,
     "pauses": [],
-    "last_cycle": 1798835701,
-    "last_gap": 28075,
+    "last_cycle": 1798835721,
+    "last_gap": 20,
     "max_gap": 93927,
     "blocked": [],
     "costs": {
@@ -157155,7 +157180,7 @@
       "slippage": 40.290130898878395
     },
     "accounted_trades": 90,
-    "valued_cycles": 10659,
+    "valued_cycles": 10660,
     "unresolved_cycles": 0,
     "loss_pause_enabled": false,
     "last_value": 64.7326748314294,
